@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Ejercicios HTML, CSS y JS</title>
+</head>
+<body>
+    <header>
+        <h1>EJERCICIOS ADICIONALES HTML, CSS Y JAVASCRIPT</h1>
+    </header>
+    <main>
+        <section id="Ejercicio01">
+            <h2>1. Cambiar el color de fondo con un botón</h2>
+            <button id="btnExc1">Cambiar color</button>
+            <p id="color">Color actual: #FFFFFF</p>
+        </section>
+
+        <section id="Ejercicio02">
+            <h2>2. Validador de formulario simple</h2>
+            <form id="formExc2">
+                <div>
+                    <input type="text" id="inputNombreExc2" placeholder="Nombre">
+                </div>
+                <div>
+                    <input type="text" id="inputEmailExc2" placeholder="Email">    
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section id="Ejercicio03">
+            <h2>3. Un menú desplegable (dropdown) interactivo</h2>
+            <div class="dropdown-container">
+                <button id="btnMenu">Menú</button>
+                <ul id="dropdownMenu" class="dropdown-menu">
+                    <li><a href="#">Opción 1</a></li>
+                    <li><a href="#">Opción 2</a></li>
+                    <li><a href="#">Opción 3</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="Ejercicio04">
+            <h2>4. Galería de imágenes con miniaturas</h2>
+            <div class="galeria-container">
+                <div class="imagen-principal">
+                    <img id="imagenGrande" src="https://cdn.steamstatic.com/apps/dota2/videos/dota_react/heroes/renders/antimage.png" alt="Imagen principal">
+                </div>
+                
+                <div class="miniaturas">
+                    <img src="https://cdn.steamstatic.com/apps/dota2/videos/dota_react/heroes/renders/antimage.png" alt="Imagen 1" class="miniatura active">
+                    <img src="https://cdn.steamstatic.com/apps/dota2/videos/dota_react/heroes/renders/storm_spirit.png" alt="Imagen 2" class="miniatura">
+                    <img src="https://cdn.steamstatic.com/apps/dota2/videos/dota_react/heroes/renders/pudge.png" alt="Imagen 3" class="miniatura">
+                    <img src="https://cdn.steamstatic.com/apps/dota2/videos/dota_react/heroes/renders/slark.png" alt="Imagen 4" class="miniatura">
+                </div>
+            </div>
+        </section>
+
+        <section id="Ejercicio05">
+            <h2>5. Contador con botones + y –</h2>
+            <div class="contador-container">
+                <div class="contador-display">
+                    <span id="numeroContador">0</span>
+                </div>
+                <div class="contador-botones">
+                    <button id="btnRestar" class="btn-contador btn-restar">−</button>
+                    <button id="btnReset" class="btn-contador btn-reset">Reset</button>
+                    <button id="btnSumar" class="btn-contador btn-sumar">+</button>
+                </div>
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </main>
+</body>
+</html>
